@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>User Data</title>
+</head>
+
+<body>
+
+    <h1>Users</h1>
+
+    <ul>
+        <% products.forEach(prod => { %>
+            <li><strong>Name:</strong> <%= prod.name %></li>
+            <li><strong>Password:</strong> <%= prod.password %></li>
+            <hr>
+        <% }) %>
+    </ul>
+
+</body>
+
+</html>
